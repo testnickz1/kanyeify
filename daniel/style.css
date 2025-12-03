@@ -1,0 +1,128 @@
+body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #121212;
+            color: white;
+        }
+
+        /* HEADER AREA */
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            padding: 40px;
+            background: linear-gradient(180deg, #3a3a3a, #121212);
+        }
+
+        .artist-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .artist-info h1 {
+            font-size: 80px;
+            margin: 0;
+            font-weight: 900;
+        }
+
+        .artist-info .verified {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 16px;
+            color: #9f9f9f;
+        }
+
+        .artist-info .monthly-listeners {
+            margin-top: 5px;
+            color: #cccccc;
+        }
+
+        .controls {
+            padding: 20px 40px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .play-btn { 
+            width: 60px;
+            height: 40px;
+            background: #1db954;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+            transition: 0,2s;
+        }
+        .play-btn:hover{
+            background: #41eb7c;
+          
+        }
+
+        .subscribe-btn {
+            padding: 10px 25px;
+            border: 1px solid white;
+            background: transparent;
+            color: white;
+            cursor: pointer;
+            border-radius: 20px;
+            transition: 0.2s;
+        }
+
+        .subscribe-btn:hover {
+            background: white;
+            color: black;
+        }
+
+        /* TRACKLIST */
+        .tracks {
+            padding: 20px 40px;
+        }
+
+        .tracks h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .track {
+            display: grid;
+            grid-template-columns: 40px 50px auto 120px 60px;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid #2a2a2a;
+            color: #cfcfcf;
+            transition: 0.2s ease;
+        }         
+
+
+        .track:hover {
+            background: #1f1f1f;  /* немного светлее чем #121212 */
+          cursor: pointer;
+        }
+
+        .track img {
+            width: 45px;
+            height: 45px;
+            border-radius: 5px;
+        }
+
+        .track-title {
+            font-size: 16px;
+            color: white;
+        }
+
+        .explicit {
+            background: #666;
+            color: white;
+            padding: 2px 6px;
+            font-size: 11px;
+            border-radius: 3px;
+            margin-left: 6px;
+        }
+
+        .duration {
+            text-align: right;
+            color: #a9a9a9;
+        }
