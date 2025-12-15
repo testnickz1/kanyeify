@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>My Beautiful Dark Twisted Fantasy - Kanye West</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <div class="album-header">
+    <div class="back-button">
+      <a href="index.html" style="color: #b3b3b3; text-decoration: none; font-size: 16px; display: flex; align-items: center; gap: 8px;">
+        <span>←</span> Назад к профилю
+      </a>
+    </div>
+    
+    <div class="album-header-content">
+      <img src="mbdtf.jpg" alt="My Beautiful Dark Twisted Fantasy" class="album-large-cover">
+      <div class="album-header-info">
+        <div class="album-type-badge">АЛЬБОМ</div>
+        <h1>My Beautiful Dark Twisted Fantasy</h1>
+        <div class="album-artist">
+          <img src="goat.jpg" alt="Kanye" class="artist-small-img">
+          <span>Kanye West</span>
+        </div>
+        <div class="album-meta">2010 • 13 треков • 68 мин 36 сек</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="play-btn">Играть</button>
+  </div>
+
+  <div class="tracks">
+    <h2>Треки</h2>
+
+    <div class="track">
+      <div>1</div>
+      <img src="mbdtf.jpg">
+      <div class="track-title">Dark Fantasy <span class="explicit">E</span></div>
+      <div class="plays">342,894,314</div>
+      <div class="duration">4:40</div>
+    </div>
+
+    <div class="track">
+      <div>2</div>
+      <img src="mbdtf.jpg">
+      <div class="track-title">Gorgeous <span class="explicit">E</span></div>
+      <div class="plays">282,064,354</div>
+      <div class="duration">5:57</div>
+    </div>
+
+    <div class="track">
+      <div>3</div>
+      <img src="mbdtf.jpg">
+      <div class="track-title">Power <span class="explicit">E</span></div>
+      <div class="plays">550,019,561</div>
+      <div class="duration">4:11</div>
+    </div>
+
+    <div class="track">
+      <div>4</div>
+      <img src="mbdtf.jpg">
+      <div class="track-title">All of the Lights (Interlude) <span class="explicit">E</span></div>
+      <div class="plays">163,796,169</div>
+      <div class="duration">1:02</div>
+    </div>
+
+    <div class="track">
+      <div>5</div>
+      <img src="mbdtf.jpg">
+      <div class="track-title">All of the Lights <span class="explicit">E</span></div>
+      <div class="plays">672,123,644</div>
+      <div class="duration">4:59</div>
+    </div>
+
+    <div class="track">
+      <div>6</div>
+      <img src="mbdtf.jpg">
+      <div class="track-title">Monster <span class="explicit">E</span></div>
+      <div class="plays">872,123,644</div>
+      <div class="duration">6:18</div>
+    </div>
+
+    <div class="track">
+      <div>7</div>
+      <img src="mbdtf.jpg">
+      <div class="track-title">So Appalled <span class="explicit">E</span></div>
+      <div class="plays">172,123,644</div>
+      <div class="duration">6:38</div>
+    </div>
+
+    <div class="track">
+      <div>8</div>
+      <img src="mbdtf.jpg">
+      <div class="track-title">Devil in a New Dress <span class="explicit">E</span></div>
+      <div class="plays">322,123,644</div>
+      <div class="duration">5:52</div>
+    </div>
+
+    <div class="track">
+      <div>9</div>
+      <img src="mbdtf.jpg">
+      <div class="track-title">Runaway <span class="explicit">E</span></div>
+      <div class="plays">1,050,019,561</div>
+      <div class="duration">9:07</div>
+    </div>
+
+    <div class="track">
+      <div>10</div>
+      <img src="mbdtf.jpg">
+      <div class="track-title">Hell of a Life <span class="explicit">E</span></div>
+      <div class="plays">172,123,644</div>
+      <div class="duration">5:27</div>
+    </div>
+
+    <div class="track">
+      <div>11</div>
+      <img src="mbdtf.jpg">
+      <div class="track-title">Blame Game <span class="explicit">E</span></div>
+      <div class="plays">212,123,644</div>
+      <div class="duration">7:49</div>
+    </div>
+
+    <div class="track">
+      <div>12</div>
+      <img src="mbdtf.jpg">
+      <div class="track-title">Lost in the World <span class="explicit">E</span></div>
+      <div class="plays">172,123,644</div>
+      <div class="duration">4:16</div>
+    </div>
+
+    <div class="track">
+      <div>13</div>
+      <img src="mbdtf.jpg">
+      <div class="track-title">Who Will Survive in America <span class="explicit">E</span></div>
+      <div class="plays">122,123,644</div>
+      <div class="duration">1:38</div>
+    </div>
+  </div>
+
+  <div class="player-bar">
+    <div class="player-left">
+      <img id="player-cover" src="black.jpg" alt="">
+      <div>
+        <div id="player-title">Выберите трек</div>
+      </div>
+    </div>
+
+    <div class="player-center">
+      <div class="player-controls">
+        <button class="control-btn" id="prev-btn">⏮</button>
+        <button class="control-btn" id="play-btn">⏵</button>
+        <button class="control-btn" id="next-btn">⏭</button>
+      </div>
+      <input type="range" id="progress" value="0" min="0" max="100">
+    </div>
+
+    <audio id="audio"></audio>
+  </div>
+  <script src="mbdtf.js"></script>
+</body>
+</html>

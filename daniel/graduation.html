@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Graduation - Kanye West</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <div class="album-header">
+    <div class="back-button">
+        <a href="index.html" style="color: #b3b3b3; text-decoration: none; font-size: 16px; display: flex; align-items: center; gap: 8px;">
+          <span>←</span> Назад к профилю
+        </a>
+    </div>
+
+    <div class="album-header-content">
+      <img src="Graduation.jpg" alt="Graduation" class="album-large-cover">
+      <div class="album-header-info">
+        <div class="album-type-badge">АЛЬБОМ</div>
+        <h1>Graduation</h1>
+        <div class="album-artist">
+          <img src="goat.jpg" alt="Kanye" class="artist-small-img">
+          <span>Kanye West</span>
+        </div>
+        <div class="album-meta">2007 • 14 треков • 51 мин 2 сек</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="play-btn">Играть</button>
+  </div>
+
+  <div class="tracks">
+    <h2>Треки</h2>
+
+    <div class="track">
+      <div>1</div>
+      <img src="Graduation.jpg">
+      <div class="track-title">Good Morning <span class="explicit">E</span></div>
+      <div class="plays">452,894,314</div>
+      <div class="duration">3:15</div>
+    </div>
+
+    <div class="track">
+      <div>2</div>
+      <img src="Graduation.jpg">
+      <div class="track-title">Champion <span class="explicit">E</span></div>
+      <div class="plays">382,064,354</div>
+      <div class="duration">2:48</div>
+    </div>
+
+    <div class="track">
+      <div>3</div>
+      <img src="Graduation.jpg">
+      <div class="track-title">Stronger <span class="explicit">E</span></div>
+      <div class="plays">1,250,019,561</div>
+      <div class="duration">5:12</div>
+    </div>
+
+    <div class="track">
+      <div>4</div>
+      <img src="Graduation.jpg">
+      <div class="track-title">I Wonder <span class="explicit">E</span></div>
+      <div class="plays">263,796,169</div>
+      <div class="duration">4:03</div>
+    </div>
+
+    <div class="track">
+      <div>5</div>
+      <img src="Graduation.jpg">
+      <div class="track-title">Good Life <span class="explicit">E</span></div>
+      <div class="plays">572,123,644</div>
+      <div class="duration">3:27</div>
+    </div>
+
+    <div class="track">
+      <div>6</div>
+      <img src="Graduation.jpg">
+      <div class="track-title">Can't Tell Me Nothing <span class="explicit">E</span></div>
+      <div class="plays">872,123,644</div>
+      <div class="duration">4:31</div>
+    </div>
+
+    <div class="track">
+      <div>7</div>
+      <img src="Graduation.jpg">
+      <div class="track-title">Barry Bonds <span class="explicit">E</span></div>
+      <div class="plays">172,123,644</div>
+      <div class="duration">3:24</div>
+    </div>
+
+    <div class="track">
+      <div>8</div>
+      <img src="Graduation.jpg">
+      <div class="track-title">Drunk and Hot Girls <span class="explicit">E</span></div>
+      <div class="plays">122,123,644</div>
+      <div class="duration">5:13</div>
+    </div>
+
+    <div class="track">
+      <div>9</div>
+      <img src="Graduation.jpg">
+      <div class="track-title">Flashing Lights <span class="explicit">E</span></div>
+      <div class="plays">1,552,894,314</div>
+      <div class="duration">3:57</div>
+    </div>
+
+    <div class="track">
+      <div>10</div>
+      <img src="Graduation.jpg">
+      <div class="track-title">Everything I Am <span class="explicit">E</span></div>
+      <div class="plays">272,123,644</div>
+      <div class="duration">3:47</div>
+    </div>
+
+    <div class="track">
+      <div>11</div>
+      <img src="Graduation.jpg">
+      <div class="track-title">The Glory <span class="explicit">E</span></div>
+      <div class="plays">172,123,644</div>
+      <div class="duration">3:33</div>
+    </div>
+
+    <div class="track">
+      <div>12</div>
+      <img src="Graduation.jpg">
+      <div class="track-title">Homecoming <span class="explicit">E</span></div>
+      <div class="plays">372,123,644</div>
+      <div class="duration">3:23</div>
+    </div>
+
+    <div class="track">
+      <div>13</div>
+      <img src="Graduation.jpg">
+      <div class="track-title">Big Brother <span class="explicit">E</span></div>
+      <div class="plays">122,123,644</div>
+      <div class="duration">4:47</div>
+    </div>
+  </div>
+
+  <div class="player-bar">
+    <div class="player-left">
+      <img id="player-cover" src="black.jpg" alt="">
+      <div>
+        <div id="player-title">Выберите трек</div>
+      </div>
+    </div>
+
+    <div class="player-center">
+      <div class="player-controls">
+        <button class="control-btn" id="prev-btn">⏮</button>
+        <button class="control-btn" id="play-btn">⏵</button>
+        <button class="control-btn" id="next-btn">⏭</button>
+      </div>
+      <input type="range" id="progress" value="0" min="0" max="100">
+    </div>
+
+    <audio id="audio"></audio>
+  </div>
+  <script src="album.js"></script>
+</body>
+</html>

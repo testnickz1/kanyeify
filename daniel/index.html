@@ -53,7 +53,7 @@
 
         <div class="track">
             <div>4</div>
-            <img src="https://i.imgur.com/j1zftP3.jpeg">
+            <img src="drop.jpg">
             <div class="track-title">All Falls Down <span class="explicit">E</span></div>
             <div class="plays">963 796 169</div>
             <div class="duration">3:43</div>
@@ -67,6 +67,48 @@
             <div class="duration">4:31</div>
         </div>
     </div>
-    <script class ="demo.js"></script>
+
+    <div class="albums-section">
+        <h2>Альбомы</h2>
+        <div class="albums-grid">
+            <a href="graduation.html" class="album-card">
+                <img src="Graduation.jpg" alt="Graduation" class="album-cover">
+                <div class="album-info">
+                    <h3 class="album-title">Graduation</h3>
+                    <p class="album-type">2007 - Альбом</p>
+                </div>
+            </a>
+            
+            <a href="mbdtf.html" class="album-card">
+                <img src="mbdtf.jpg" alt="My Beautiful Dark Twisted Fantasy" class="album-cover">
+                <div class="album-info">
+                    <h3 class="album-title">My Beautiful Dark Twisted Fantasy</h3>
+                    <p class="album-type">2010 - Альбом</p>
+                </div>
+            </a>
+        </div>
+    </div>
+
+
+    <div class="player-bar">
+        <div class="player-left">
+            <img id="player-cover" src="black.jpg" alt="">
+            <div>
+                <div id="player-title">Выберите трек</div>
+            </div>
+        </div>
+
+        <div class="player-center">
+            <div class="player-controls">
+                <button class="control-btn" id="prev-btn">⏮</button>
+                <button class="control-btn" id="play-btn">⏵</button>
+                <button class="control-btn" id="next-btn">⏭</button>
+            </div>
+            <input type="range" id="progress" value="0" min="0" max="100">
+        </div>
+
+        <audio id="audio"></audio>
+    </div>
+    <script src="demo.js"></script>
 </body>
 </html>
